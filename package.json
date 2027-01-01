@@ -1,0 +1,33 @@
+{
+  "name": "the-ledger-ifnation-2d",
+  "version": "1.0.0",
+  "private": true,
+  "description": "The Ledger — Pure 2D / 2.5D multi-plane IFNation-style Remotion animation (1920x1080, zero 3D/WebGL).",
+  "scripts": {
+    "start": "remotion studio src/index.ts",
+    "build": "remotion bundle src/index.ts",
+    "render": "remotion render src/index.ts Main out/the-ledger.mp4",
+    "render:draft": "remotion render src/index.ts Main out/draft.mp4 --scale=0.5 --frames=0-149",
+    "typecheck": "tsc --noEmit",
+    "download-assets": "node scripts/download_assets.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.549",
+    "@remotion/cli": "4.0.549",
+    "@remotion/media": "4.0.549",
+    "@remotion/media-utils": "4.0.549",
+    "@remotion/renderer": "4.0.549",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "remotion": "4.0.549"
+  },
+  "devDependencies": {
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "esbuild": "0.28.0",
+    "typescript": "^5.7.2"
+  },
+  "overrides": {
+    "esbuild": "0.28.0"
+  }
+}
